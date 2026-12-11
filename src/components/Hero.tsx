@@ -4,10 +4,10 @@ import { GithubIcon, LinkedinIcon } from './icons/BrandIcons'
 
 const codeLines = [
   { indent: 0, text: <><span className="text-accent-soft">const</span> engineer = {'{'}</> },
-  { indent: 1, text: <>name: <span className="text-emerald-400">'Harsh Kumar'</span>,</> },
+  { indent: 1, text: <>name: <span className="text-emerald-400">'Harsh Shankar Kumar'</span>,</> },
   { indent: 1, text: <>role: <span className="text-emerald-400">'Full Stack Developer'</span>,</> },
   { indent: 1, text: <>stack: [<span className="text-emerald-400">'React'</span>, <span className="text-emerald-400">'Next.js'</span>, <span className="text-emerald-400">'Python'</span>,<span className="text-emerald-400">'JavaScript'</span>,<span className="text-emerald-400">'TypeScript'</span>],</> },
-  { indent: 1, text: <>experience: <span className="text-orange-400">'3.1+ years'</span>,</> },
+  { indent: 1, text: <>experience: <span className="text-orange-400">'3.2+ years'</span>,</> },
   { indent: 1, text: <>shipsProduction: <span className="text-orange-400">true</span>,</> },
   { indent: 0, text: '}' },
 ]
@@ -23,7 +23,7 @@ export default function Hero() {
           </span>
 
           <h1 className="mt-6 text-4xl font-bold leading-tight text-text md:text-5xl">
-            Hi, I'm <span className="text-accent-soft">Harsh Kumar</span>
+            Hi, I'm <span className="text-accent-soft">Harsh Shankar Kumar</span>
             <br />
             I build{' '}
             <span className="bg-gradient-to-r from-accent-soft to-blue-400 bg-clip-text text-transparent">
