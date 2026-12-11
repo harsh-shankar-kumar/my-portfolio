@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(rm -f index.html)",
+      "Bash(npm create *)",
+      "Bash(yes)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(rm -rf /tmp/claude-1000/-home-harsh-Sites-portfolio/7645639b-6e06-45a2-a6fd-d7238ca83e7d/scratchpad/portfolio-scaffold)",
+      "Bash(npm install *)",
+      "Bash(mkdir -p /home/harsh/Sites/portfolio/src/data /home/harsh/Sites/portfolio/src/components && rm -f /home/harsh/Sites/portfolio/src/App.css /home/harsh/Sites/portfolio/src/assets/react.svg /home/harsh/Sites/portfolio/src/assets/hero.png /home/harsh/Sites/portfolio/src/assets/vite.svg && cp \"/home/harsh/Downloads/Updated_Resume.pdf\" /home/harsh/Sites/portfolio/public/Harsh_Shankar_Kumar_Resume.pdf && ls /home/harsh/Sites/portfolio/public)",
+      "Bash(npm run *)",
+      "Bash(npx --no-install playwright --version)",
+      "Bash(npm ls *)",
+      "Bash(node -e \"require.resolve\\('playwright'\\)\")",
+      "Bash(mkdir -p /tmp/claude-1000/-home-harsh-Sites-portfolio/7645639b-6e06-45a2-a6fd-d7238ca83e7d/scratchpad/pw-check)",
+      "Bash(npm init *)",
+      "Bash(npx playwright *)",
+      "Bash(node screenshot.js)",
+      "Bash(node screenshot2.js)",
+      "Bash(lsof -ti:5173 -sTCP:LISTEN)",
+      "Bash(xargs -r kill)",
+      "Bash(mkdir -p /home/harsh/Downloads)",
+      "Bash(google-chrome --headless --disable-gpu --no-sandbox --print-to-pdf=\"/home/harsh/Downloads/LinkedIn_Profile_Audit_Harsh_Shankar_Kumar.pdf\" --no-pdf-header-footer \"/tmp/claude-1000/-home-harsh-Sites-portfolio/7645639b-6e06-45a2-a6fd-d7238ca83e7d/scratchpad/linkedin-audit.html\")"
+    ],
+    "additionalDirectories": [
+      "/home/harsh/Downloads"
+    ]
+  }
+}
